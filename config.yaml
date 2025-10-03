@@ -1,0 +1,99 @@
+feeds:
+  # ---- GHANA ----
+  - name: MyJoyOnline
+    url: https://www.myjoyonline.com/feed/
+    type: news
+    default_topic: politics
+    country: Ghana
+
+  - name: CitiNewsroom
+    url: https://citinewsroom.com/feed/
+    type: news
+    default_topic: mixed
+    country: Ghana
+
+  - name: GhanaWeb
+    url: https://www.ghanaweb.com/feed/
+    type: news
+    default_topic: mixed
+    country: Ghana
+
+  - name: Graphic Online
+    url: https://www.graphic.com.gh/news?format=feed&type=rss
+    type: news
+    default_topic: politics
+    country: Ghana
+
+  - name: 3News
+    url: https://3news.com/feed/
+    type: news
+    default_topic: mixed
+    country: Ghana
+
+  - name: Starr FM
+    url: https://starrfm.com.gh/feed/
+    type: news
+    default_topic: mixed
+    country: Ghana
+
+  - name: Adom Online
+    url: https://www.adomonline.com/feed/
+    type: news
+    default_topic: mixed
+    country: Ghana
+
+  - name: Joy Sports
+    url: https://www.myjoyonline.com/sports/feed/
+    type: sports
+    default_topic: sports
+    country: Ghana
+
+  # ---- NIGERIA ----
+  - name: Punch NG
+    url: https://punchng.com/feed/
+    type: news
+    default_topic: mixed
+    country: Nigeria
+
+  - name: The Guardian Nigeria
+    url: https://guardian.ng/feed/
+    type: news
+    default_topic: mixed
+    country: Nigeria
+
+  - name: Vanguard Nigeria
+    url: https://www.vanguardngr.com/feed/
+    type: news
+    default_topic: mixed
+    country: Nigeria
+
+  - name: Channels TV
+    url: https://www.channelstv.com/feed/
+    type: news
+    default_topic: politics
+    country: Nigeria
+
+  # ---- SOUTH AFRICA ----
+  - name: News24
+    url: https://www.news24.com/rss
+    type: news
+    default_topic: mixed
+    country: South Africa
+
+  - name: Eyewitness News (EWN)
+    url: https://ewn.co.za/RSS
+    type: news
+    default_topic: mixed
+    country: South Africa
+
+  - name: Mail & Guardian
+    url: https://mg.co.za/rss/
+    type: news
+    default_topic: politics
+    country: South Africa
+
+  - name: TimesLive
+    url: https://www.timeslive.co.za/rss/
+    type: news
+    default_topic: mixed
+    country: South Africa
